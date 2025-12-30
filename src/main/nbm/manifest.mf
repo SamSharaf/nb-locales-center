@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+OpenIDE-Module-Localizing-Bundle: name/sam12three/nbplugin/localesupdatecenter/Bundle.properties
+OpenIDE-Module-Layer: name/sam12three/nbplugin/localesupdatecenter/layer.xml
+OpenIDE-Module-Install: name/sam12three/nbplugin/localesupdatecenter/Installer.class
+AutoUpdate-Show-In-Client: true

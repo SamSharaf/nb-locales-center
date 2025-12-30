@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!DOCTYPE module_updates PUBLIC "-//NetBeans//DTD Autoupdate Catalog 2.8//EN" "https://netbeans.apache.org/dtds/autoupdate-catalog-2_8.dtd">
+<module_updates timestamp="٢٩/٥٨/٠٤/٢٦/١٢/٢٠٢٥">
+
+
+
+<module codenamebase="name.sam12three.nbidelocales.fragmentskit" distribution="fragments-kit-2.0.0-SNAPSHOT.nbm" downloadsize="5187" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="true" OpenIDE-Module="name.sam12three.nbidelocales.fragmentskit" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="This kit plugin depends on a number of fragments so a single install brings them into your IDE." OpenIDE-Module-Module-Dependencies="name.sam12three.netbeanscoreui &gt; 0, name.sam12three.modulesprojectui &gt; 0, name.sam12three.netbeansmodulesutilities &gt; 0, name.sam12three.netbeansmoduleseditoractions &gt; 0, name.sam12three.netbeansmoduleseditorbreadcrumbs, name.sam12three.netbeansspidebuggerui &gt; 0, name.sam12three.netbeansmodulesprojectuiapi &gt; 0, name.sam12three.netbeansmodulesapisupportant &gt; 0, name.sam12three.netbeansmodulesapisupportproject &gt; 0" OpenIDE-Module-Name="NetBeans IDE Locales Kit" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Installs the NetBeans core UI and project UI locale fragments together." OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="689d433e9262d94170c0106028ae0ef67b667f07a849c9a99bc3b6ec47808f59f657d72ef6c66442547491940234458f34b74570ed6ec5e24e5fe02705114042"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeanscoreui" distribution="netbeanscoreui-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="38340" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeanscoreui" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.core.ui" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.core.ui IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.core.ui fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="bf3d7fe98e6cc8ecdac1807b324c78b0576b483c5838d209f16801b7ba0a42947acf8bd36a5fcda5f4db73ba76ebbb7f384530f79f2c586130265d5e79ef632c"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansmodulesapisupportproject" distribution="netbeansmodulesapisupportproject-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="32428" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansmodulesapisupportproject" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.apisupport.project" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.apisupport.project IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.apisupport.project fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="034399dca9a21156d004cec82083b058e25870c9b66697342ef70be47e0ab41871a4166ec32bb3f4bdc5c0dd3652c038ca8c656e9d682a6384199fe6dbb6193b"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansmodulesapisupportant" distribution="netbeansmodulesapisupportant-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="359322" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansmodulesapisupportant" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.apisupport.ant" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.editor.actions IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.editor.actions fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="b9cf2896fdc0d8dd6ecf582dcdbb6b7f12d5933a6c3cb233f942a40a22ad8f298b8c29ea4cb13fba4d0cf5d19a06839a0a8b1a210ab540e8b1334ac4334fb5d5"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansmoduleseditoractions" distribution="netbeansmoduleseditoractions-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="12529" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansmoduleseditoractions" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.editor.actions" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.editor.actions IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.editor.actions fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="2346bd79ee423d53e2bb459eb4decf0b7620a5dcfe6bb0e743fb62c835527905c57ef9f5f838ee17acd12c461fe273c4958dc435e686a6cb0065c04245f66bf4"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansmoduleseditorbreadcrumbs" distribution="netbeansmoduleseditorbreadcrumbs-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="11702" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansmoduleseditorbreadcrumbs" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.editor.breadcrumbs" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.editor.breadcrumbs IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.editor.breadcrumbs fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="d833138f66a838d2f4c8c8dfcd3456962738faa0a4632598b6b0173cf2893f7478d8a90db875e3487be972a490342267a6d574fb53283f587a6265baabab33ac"/>
+</module>
+
+<module codenamebase="name.sam12three.modulesprojectui" distribution="modulesprojectui-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="87956" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.modulesprojectui" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.projectui" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.project.ui IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.project.ui fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="8cff5b4fd51b26697f32497e56931812da2c9c5983dac6e21a6aa10d0590e8ab4c596a48062062514164cca9d3de4af32c1b472ce1db01593e135f71e58f02a8"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansmodulesprojectuiapi" distribution="netbeansmodulesprojectuiapi-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="31508" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansmodulesprojectuiapi" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.projectuiapi" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.projectuiapi IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.projectuiapi fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="35d47daeb068b7546950162eef09cfc2ea103e78d631e758299f14fa0c8be110f7a32330be8a604591b45813b3992c89bb0d23c9a3c239c7450618f7f2f5af01"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansmodulesutilities" distribution="netbeansmodulesutilities-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="19749" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansmodulesutilities" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.modules.utilities" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.modules.utilities IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.modules.utilities fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="09e614e9dd11cfdaa708cf3d998f3978c6b2ff6279de2cc7521b307880c66242f9ff6dd124c79e07f26ca0058c39eb11dfbeda7e78c2cb4e94f9ca76aede98fa"/>
+</module>
+
+<module codenamebase="name.sam12three.netbeansspidebuggerui" distribution="netbeansspidebuggerui-fragment-2.0.0-SNAPSHOT.nbm" downloadsize="199174" license="534B0EDD" moduleauthor="Maintainer is Sam Sharaf" needsrestart="false" releasedate="٢٠٢٥/١٢/٢٥">
+        
+    <manifest AutoUpdate-Show-In-Client="false" OpenIDE-Module="name.sam12three.netbeansspidebuggerui" OpenIDE-Module-Display-Category="Infrastructure" OpenIDE-Module-Fragment-Host="org.netbeans.spi.debugger.ui" OpenIDE-Module-Implementation-Version="2.0.0-٢٠٢٥١٢٢٦" OpenIDE-Module-Java-Dependencies="Java &gt; 1.8" OpenIDE-Module-Long-Description="Localizes org.netbeans.spi.debugger.ui IDE module." OpenIDE-Module-Module-Dependencies="org.netbeans.api.annotations.common/1 &gt; 1.57, org.openide.util &gt; 9.37, org.openide.awt &gt; 7.97, org.openide.modules &gt; 7.77" OpenIDE-Module-Name="org.netbeans.spi.debugger.ui fragment" OpenIDE-Module-Requires="org.openide.modules.ModuleFormat1" OpenIDE-Module-Short-Description="Languages localization" OpenIDE-Module-Specification-Version="2.0.0"/>
+        
+
+    <message_digest algorithm="SHA-512" value="6fcb13505a0c45faf67fa6481a56d0acffdbfa897c4f9c71df1c103357457261102606c7bfcee599d3f5fd6792b9f4266600358e9bb913a1a9c8071fdb293c44"/>
+</module>
+
+<license name="534B0EDD">Copyright  2025
+-----------------------------------------------------
+License terms:
+Unknown</license>
+</module_updates>
+
